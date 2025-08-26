@@ -1,0 +1,13 @@
+.container{
+    width: 80%;
+    
+    display: flex;
+    justify-content: center;
+    
+    
+}
+.carre{
+    width: 20%;
+    height: 100px;
+    background-color: chocolate;
+}
